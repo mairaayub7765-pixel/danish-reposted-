@@ -1,0 +1,6 @@
+{
+  "name": "QistHub Pakistan",
+  "description": "Pakistan's premium e-commerce installment hub with interactive calculators, bank card tenure analysis, and 'Check Karo, Pay Karo' local payment integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
